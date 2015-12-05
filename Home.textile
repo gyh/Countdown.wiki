@@ -1,0 +1,3 @@
+Welcome to the Countdown wiki!
+
+这项目主要是介绍各种倒计时。
